@@ -142,4 +142,4 @@ If already on `main`/`master`, skip the checkout and merge, and hand off just `g
 4. **Gradient** = `Galleary.module.css` (match to the NEW image colors)
 5. Always read the image to analyze colors before setting gradient
 6. Always run `npm run lint` and `npm run build` before committing
-7. Always commit AND push (`git push origin main`) — never leave changes unpushed
+7. Always commit, merge into `main`/`master`, AND push — never leave changes unpushed or unmerged

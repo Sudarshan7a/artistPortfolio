@@ -1,6 +1,13 @@
 {
   "name": "artistportfolio",
   "private": true,
+  "packageManager": "pnpm@12.6.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "onFail": "error"
+    }
+  },
   "version": "0.0.0",
   "type": "module",
   "engines": {
