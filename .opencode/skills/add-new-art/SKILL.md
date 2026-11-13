@@ -99,13 +99,15 @@ Use pnpm — the repo's `package.json` sets `devEngines.packageManager` to pnpm,
 
 Both must pass before committing.
 
-## Step 7: Commit, merge locally, then hand off merge + push commands
+## Step 7: Commit, then hand off merge + push commands
 
-The agent has no push permission. Do this:
+**Confirmed environment limit: this agent cannot `git merge` or `git push`** (both return `Permission denied: shell`). Do NOT waste turns retrying them.
 
-1. Commit the work.
-2. Merge into `main`/`master` locally if the repo uses branches.
-3. **Never attempt `git push`.** Instead, print the exact merge + push commands for the owner to run in their own terminal.
+Do this:
+
+1. Commit the work locally.
+2. Never attempt `git merge` or `git push`.
+3. Always end the response with a copy-paste block the owner runs in their own terminal — including the merge and the push.
 
 ```bash
 # agent runs these (local only)
