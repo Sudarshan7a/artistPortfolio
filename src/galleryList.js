@@ -7,6 +7,13 @@ export const galleryList = [
   [
     1,
     {
+      name: "fullCom_rose",
+      loc: "images/fullCom/fullCom_rose.jpg",
+    },
+  ],
+  [
+    1,
+    {
       name: "fullCom_Moon_Fox_Hsin",
       loc: "images/fullCom/fullCom_Moon_Fox_Hsin.jpg",
     },
@@ -79,13 +86,6 @@ export const galleryList = [
     {
       name: "fullCom_Mafia_waifu_21",
       loc: "images/fullCom/fullCom_Mafia_waifu_21.jpg",
-    },
-  ],
-  [
-    1,
-    {
-      name: "fullCom_rose",
-      loc: "images/fullCom/fullCom_rose.jpg",
     },
   ],
   [
