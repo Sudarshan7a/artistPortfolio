@@ -91,21 +91,37 @@ Edit `src/pages/components/Galleary/Galleary.module.css`. Update the `.latesArt`
 ## Step 6: Verify
 
 ```bash
-npm run lint
-npm run build
+pnpm run lint
+pnpm run build
 ```
+
+Use pnpm — the repo's `package.json` sets `devEngines.packageManager` to pnpm, so `npm run` fails with `EBADDEVENGINES`.
 
 Both must pass before committing.
 
-## Step 7: Commit and push
+## Step 7: Commit, merge locally, then hand off merge + push commands
 
-Stage all changes, commit, and push — always, no exceptions:
+The agent has no push permission. Do this:
+
+1. Commit the work.
+2. Merge into `main`/`master` locally if the repo uses branches.
+3. **Never attempt `git push`.** Instead, print the exact merge + push commands for the owner to run in their own terminal.
 
 ```bash
-git add src/galleryList.js src/pages/components/Galleary/Galleary.module.css src/pages/components/Galleary/LatestWork.jsx public/images/fullCom/NEW_IMAGE.jpg
+# agent runs these (local only)
+git add src/galleryList.js src/pages/components/Galleary/Galleary.module.css src/pages/components/Galleary/LatestWork.jsx .opencode/skills/add-new-art/SKILL.md public/images/fullCom/NEW_IMAGE.jpg
 git commit -m "feat(gallery): add NEW_IMAGE as latest artwork and update gallery list"
+```
+
+Then end the response with the handoff block, using the real branch name — include both the merge and the push so the owner runs one copy-paste block:
+
+```bash
+git checkout main
+git merge <BRANCH> --no-ff -m "feat(gallery): merge NEW_IMAGE artwork update"
 git push origin main
 ```
+
+If already on `main`/`master`, skip the checkout and merge, and hand off just `git push origin main`.
 
 ## File Reference
 
